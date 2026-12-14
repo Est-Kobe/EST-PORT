@@ -50,11 +50,13 @@
 }
  
 @media (max-width: 768px) {
-  html {
+  html, body {
+    width: 100%;
+    overflow-x:  hidden;
     font-size: 80%;
   }
   .header {
-    padding: 2rem 4%;
+    padding: 1.5rem 5%;
   }
   #menu-icon {
     display: block;
